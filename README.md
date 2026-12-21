@@ -18,8 +18,8 @@ A relational database management system designed to streamline end-to-end restau
 
 ---
 
-### 📂 Repository Contents
-*(Upload your project files here using **Add file → Upload files**)*
-- `database/` — SQL Server DDL scripts (`CREATE TABLE`) and Data Dictionary
-- `diagrams/` — DFD Levels 0–2 and relational schema diagrams (Visio / PDF / PNG)
-- `docs/` — Project report and UI Workflows
+## 📂 Repository Contents
+
+* **[Project Report (PDF)](./TeeYaiShabu_DatabaseSystem_Report.pdf)** — Complete documentation including Context Diagram, DFD Levels 0–2, Data Dictionary, Relational Schema, and SQL Server DDL scripts.
+* **[Presentation Slides (PDF)](./TeeYaiShabu_DatabaseSystem_Presentation.pdf)** — Overview slides summarizing system workflows and database design.
+* **[Database Diagram (PDF)](./MyTeeYaiDB_Database_Diagram.pdf)** — Visual relational schema and diagrams created with Microsoft Visio (`MyTeeYaiDB`).
